@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>POWER GEOMETRY OF LONDON</title>
+
+    <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="./styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Power Geometry of London</h1>
+        <div class="sub">Virtual Field Trip + Lesson Plan — Massey (1994) + Environmental Psychology</div>
+    </header>
+
+    <div class="controls">
+        <button id="btnFit" class="btn">Fit All Stops</button>
+        <button id="btnThesis" class="btn">View Lesson Plan</button>
+    </div>
+
+    <main class="layout">
+        <section class="panel">
+            <div class="panel-inner">
+
+                <div class="block" id="thesisBlock">
+                    <h2>█ Core Argument</h2>
+                    <p>
+                        London isn't just "unequal" in the abstract. It is <strong>engineered</strong> to produce unequal
+                        <strong>mobility, visibility, and psychological load</strong> through everyday spatial decisions: thresholds, edges, legibility, policing cues, "private-public" control.
+                    </p>
+                    <p>
+                        Your job: show, stop-by-stop, how power becomes <strong>felt</strong> (stress, vigilance, restoration, belonging) because it is made <strong>spatial</strong>.
+                    </p>
+
+                    <p><strong>Learning Outcomes:</strong></p>
+                    <ul>
+                        <li>Read cities through physical cues + behavior settings</li>
+                        <li>Connect sensory conditions to stress/restoration</li>
+                        <li>Identify edges/thresholds that sort bodies without rules</li>
+                        <li>Explain "access" as time-cost + cognitive load + surveillance</li>
+                        <li>Build falsifiable claims: observation → inference → disconfirmation</li>
+                    </ul>
+                </div>
+
+                <div class="block">
+                    <h2>█ Why London?</h2>
+                    <p>
+                        London is one of the clearest real-world demonstrations of power geometry. Several factors make it particularly instructive:
+                    </p>
+                    <ul>
+                        <li><strong>Historical layering:</strong> Roman walls, medieval street patterns, Victorian infrastructure, post-war brutalism, contemporary glass towers. Each era's power relations are literally built into the ground. You can see sovereign
+                            power (Westminster), imperial power (Whitehall), financial capital (City), and neoliberal redevelopment (King's Cross) in a 5-mile radius.</li>
+
+                        <li><strong>Inherited boundaries:</strong> Unlike grid cities (Manhattan, Barcelona), London's organic growth created boundaries that feel "natural" but are deeply political. Rivers, rail lines, parks—all channeling movement in ways
+                            that sort bodies by class, race, purpose.</li>
+
+                        <li><strong>Class-coded mobility:</strong> The Tube, bus, taxi, Uber, private car, bicycle—each mode maps onto social position and produces different relationships to the city. Massey's "differential mobility" is viscerally legible
+                            here.
+                        </li>
+
+                        <li><strong>Hybrid public-private space:</strong> Corporate plazas, redeveloped stations, "privately owned public space" (POPS). London pioneered the privatization of public space. Who regulates? Who enforces? Who belongs? These questions
+                            are written into the pavement.</li>
+
+                        <li><strong>Comparison to NYC:</strong> Both are global financial centers, but organized through opposite spatial logics. NYC: grid + speed + commercial transparency. London: inheritance + complexity + encoded class boundaries. Comparing
+                            them reveals that power geometry isn't one pattern—it's how capital adapts to local spatial histories.</li>
+                    </ul>
+                    <p>
+                        Massey herself was based in London (Open University, Milton Keynes) and her work on power geometry emerged from observing exactly these dynamics. When she writes about "who moves and who doesn't," she's describing Heathrow business travelers vs East End
+                        residents displaced by Docklands redevelopment. This isn't abstract theory—it's materialized in this city.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>█ Power Geometry (Massey)</h2>
+                    <p>
+                        Doreen Massey's "power geometry" (1994) argues that globalization produces differentiated mobility and access, not universal connectivity. Some groups move frictionlessly through space; others are stuck in place or displaced. Crucially, this isn't just
+                        about <em>having</em> resources—it's about the
+                        <strong>spatial arrangements</strong> that produce differential power.
+                    </p>
+                    <p>
+                        <strong>Key insight:</strong> "Different social groups have distinct relationships to... instantaneous global communication. The point concerns not merely the issue of who moves and who doesn't... it is also about power in relation
+                        to the flows and the movement. Different social groups have distinct relationships to this anyway differentiated mobility: some are more in charge of it than others; some initiate flows and movement, others don't; some are more
+                        on the receiving end of it than others" (Massey 1994, p. 149).
+                    </p>
+                    <p>
+                        Power geometry asks: <strong>Who can cross this threshold easily? Who has to detour? Who feels
+            authorized to linger? Who gets moved along?</strong> These aren't abstract questions. They're encoded in street widths, bollard placement, surveillance visibility, seating availability, wayfinding complexity.
+                    </p>
+                    <p class="small">
+                        <strong>Source:</strong> Massey, D. (1994). <em>Space, Place and Gender</em>. Minneapolis: University of Minnesota Press. See especially Chapter 6: "A Global Sense of Place" and Chapter 7: "Power-Geometry and a Progressive Sense
+                        of Place."
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>█ Environmental Psychology Bridge</h2>
+                    <p>
+                        Power geometry describes <strong>what</strong> happens (differential access, mobility, visibility). Environmental psychology explains <strong>how</strong> it's experienced and <strong>why</strong> it works.
+                    </p>
+                    <ul>
+                        <li><strong>Lewin (field theory):</strong> Environment as field of forces—paths that draw you in, barriers that deflect. Power geometry becomes legible as vectors: who flows where, what blocks whom.</li>
+
+                        <li><strong>Heft (affordances):</strong> Environments offer possibilities for action, but affordances are differentially available. A plaza "affords" gathering for some; for others it affords surveillance, exposure, being moved along.
+                            Same space, different affordance set depending on your position in the power geometry.
+                        </li>
+
+                        <li><strong>Gifford (environmental stress):</strong> Sensory overload, crowding, noise, unpredictability tax attention and increase vigilance. High-stress environments aren't neutral—they're often concentrated where people have the
+                            least power to avoid them. Stress becomes a spatial sorting mechanism.</li>
+
+                        <li><strong>Seamon (place / insideness):</strong> "Insideness" = feeling authorized to occupy space without self-consciousness. "Outsideness" = constant monitoring, reorientation, awareness that you don't belong. Massey's power geometry
+                            produces systematic insideness for some, systematic outsideness for others.</li>
+                    </ul>
+                    <p>
+                        <strong>The synthesis:</strong> Power geometry isn't just policy or economics. It's materialized in built form, and that form produces psychological states (stress, ease, belonging, vigilance) that reinforce differential access.
+                        Space doesn't just reflect inequality—it <strong>generates</strong> it, in real time, through the body's response to environmental cues.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>█ Field Stops</h2>
+                    <div id="stopList" class="stop-list"></div>
+                </div>
+
+                <div class="block">
+                    <h2>█ Methods (Disciplined Field Observation)</h2>
+                    <p>
+                        These aren't casual impressions. You're doing systematic environmental analysis. Each method below corresponds to a psychological or spatial mechanism.
+                    </p>
+                    <ul>
+                        <li><strong>Behavior setting read (Barker):</strong> What actions are scripted as "default" here? Who lingers, who hurries, who stops, who's moved along? Settings have roles—are you performing the right one?</li>
+
+                        <li><strong>Affordance audit (Gibson/Heft):</strong> List what the environment invites vs blocks. Not just physical (can you sit?) but social (should you sit? will you be bothered?). Affordances are political.</li>
+
+                        <li><strong>Sensory load notes (Gifford):</strong> What demands attention? Noise, visual complexity, unpredictable movement, surveillance cues. High load = stress = "I don't want to be here." Who can afford to avoid high-load environments?</li>
+
+                        <li><strong>Boundary logic (Massey/Lewin):</strong> What creates edges? Rail lines, arterial roads, elevation changes, private plazas. How much time/stress does crossing cost? Boundaries aren't neutral—they protect some, contain others.</li>
+
+                        <li><strong>Claim discipline:</strong> Separate what you <strong>observed</strong> (concrete, descriptive, no causal language) from what you <strong>infer</strong> (mechanism linking design → behavior → power). Then: what would <strong>disconfirm</strong>                            your inference? If you can't imagine being wrong, you're not making an analytic claim.</li>
+                    </ul>
+                    <p class="small muted">
+                        <strong>Example:</strong> "Benches are sparse" = observed. "Sparse seating discourages lingering, filtering for high-purpose users (commuters, tourists on schedule)" = inferred. "If I saw people sitting on the ground or leaning
+                        against walls in large numbers, that would challenge the claim that design successfully filters for purpose" = disconfirming evidence.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>█ How to Use This Lesson</h2>
+                    <p><strong>Before the field trip (virtual or physical):</strong></p>
+                    <ul>
+                        <li>Read Massey (1994), Chapter 6-7 on power geometry</li>
+                        <li>Review environmental psych concepts (Lewin, Heft, Gifford, Seamon)</li>
+                        <li>Discuss: What does "differential mobility" look like in built form?</li>
+                    </ul>
+
+                    <p><strong>During the field trip:</strong></p>
+                    <ul>
+                        <li>For each stop: read the claim, check the media, then fill in your structured notes</li>
+                        <li>Focus on <strong>observed</strong> first—what do you actually see/hear/sense?</li>
+                        <li>Use the prompts to guide your analysis (Read Environment / Sensory / Power)</li>
+                        <li>Compare your notes to the prefilled observations—what did you miss? What did you see differently?</li>
+                    </ul>
+
+                    <p><strong>After the field trip:</strong></p>
+                    <ul>
+                        <li>Discussion: Which stop made power geometry most visible? Why?</li>
+                        <li>Compare across stops: Where is power operational (securitization, throughput, gatekeeping)?</li>
+                        <li>NYC comparison: How would these mechanisms show up differently in NYC's spatial logic?</li>
+                        <li>Synthesis: Write a short argument connecting ONE stop to Massey's power geometry concept with specific evidence from your field notes</li>
+                    </ul>
+
+                    <p class="small muted">
+                        <strong>Extension:</strong> Map your own city using the same framework. Where are the edges? Who moves easily? Who doesn't? What environmental cues produce the sorting?
+                    </p>
+
+                    <p><strong>Assessment Options:</strong></p>
+                    <ul class="small">
+                        <li><strong>Field notes (formative):</strong> Structured notes for 3+ stops, showing observed/inferred/ disconfirm discipline</li>
+                        <li><strong>Short paper (summative):</strong> 1000 words connecting one stop to Massey's power geometry with specific environmental psychology mechanisms</li>
+                        <li><strong>Comparative analysis:</strong> Choose one London stop and map its equivalent in your home city. How does power geometry operate differently?</li>
+                        <li><strong>Group presentation:</strong> Teams take one stop each, present their analysis, discuss how stops interconnect to produce city-wide power geometry</li>
+                    </ul>
+                </div>
+
+                <div class="block">
+                    <h2>█ Key Terms</h2>
+                    <p class="small"><strong>Power geometry:</strong> Massey's concept describing how different social groups have differentiated relationships to mobility, flows, and spatial connectivity. Not just who moves but who controls movement, who initiates it,
+                        who's on the receiving end.</p>
+
+                    <p class="small"><strong>Affordance:</strong> What an environment offers or provides for action (Gibson/Heft). Crucially, affordances are relative to the organism—same space, different affordances for different users.</p>
+
+                    <p class="small"><strong>Behavior setting:</strong> A stable pattern of behavior and environmental features (Barker). Places have scripts; we perform roles. Settings regulate without explicit rules.</p>
+
+                    <p class="small"><strong>Insideness/Outsideness:</strong> Phenomenological terms (Seamon) for feeling authorized to occupy space vs feeling like you're trespassing, being watched, don't belong. Power geometry produces systematic insideness for some,
+                        outsideness for others.</p>
+
+                    <p class="small"><strong>Environmental stress:</strong> Psychological load from sensory overload, crowding, noise, unpredictability (Gifford). High-stress environments tax attention and increase vigilance. Stress becomes a spatial sorting mechanism.</p>
+
+                    <p class="small"><strong>Field theory:</strong> Lewin's framework treating environment as a field of forces— paths, barriers, valences. Behavior is a function of person and environment as an integrated field.</p>
+
+                    <p class="small"><strong>Differential mobility:</strong> The core of power geometry. Not binary (mobile vs immobile) but graduated: who moves easily, who with difficulty, who's stuck, who's displaced, who controls the infrastructure of movement.</p>
+                </div>
+
+                <div class="block">
+                    <h2>█ Further Reading</h2>
+                    <ul>
+                        <li><strong>Massey, D. (1994).</strong> <em>Space, Place and Gender.</em> University of Minnesota Press. [Core text—chapters 6-7 essential]</li>
+
+                        <li><strong>Massey, D. (2005).</strong> <em>For Space.</em> Sage. [Develops power-geometry further; more advanced]
+                        </li>
+
+                        <li><strong>Lewin, K. (1936).</strong> <em>Principles of Topological Psychology.</em> [Field theory foundations]
+                        </li>
+
+                        <li><strong>Heft, H. (2001).</strong> <em>Ecological Psychology in Context.</em> Psychology Press. [Affordances + place]</li>
+
+                        <li><strong>Gifford, R. (2014).</strong> <em>Environmental Psychology</em> (5th ed.). Optimal Books. [Chapters on stress, restoration, crowding]</li>
+
+                        <li><strong>Seamon, D. (1979).</strong> <em>A Geography of the Lifeworld.</em> St. Martin's Press. [Phenomenology of place; insideness/outsideness]</li>
+
+                        <li><strong>Soja, E. (2010).</strong> <em>Seeking Spatial Justice.</em> University of Minnesota Press. [Extends Massey's framework to justice questions]</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="map-wrap">
+            <div id="map" class="map"></div>
+
+            <div id="drawer" class="drawer">
+                <div class="drawer-top">
+                    <div>
+                        <div id="drawerKicker" class="drawer-kicker">STOP</div>
+                        <div id="drawerTitle" class="drawer-title">Select a marker</div>
+                    </div>
+                    <button id="btnClose" class="btn-close">×</button>
+                </div>
+                <div id="drawerBody" class="drawer-body">
+                    <p class="muted">Click a marker on the map or select a stop from the list.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>
